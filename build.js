@@ -6,8 +6,10 @@ import { fileURLToPath } from 'url';
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const outDir = path.join(__dirname, 'dist');
 const appOutDir = path.join(outDir, 'app');
+const publicDir = path.join(__dirname, 'public');
 
-fs.rmSync(appOutDir, { recursive: true, force: true });
+// Clean build so removed assets do not linger in the deployed output.
+fs.rmSync(outDir, { recursive: true, force: true });
 fs.mkdirSync(appOutDir, { recursive: true });
 
 await esbuild.build({
@@ -29,10 +31,16 @@ await esbuild.build({
   }
 });
 
+// Copy static assets (models, showcase images, uploads) into the output so
+// Vercel serves them straight from the CDN.
+if (fs.existsSync(publicDir)) {
+  fs.cpSync(publicDir, outDir, { recursive: true });
+}
+
 const html = fs
   .readFileSync(path.join(__dirname, 'index.html'), 'utf8')
   .replace('/src/main.tsx', '/app/bundle.js')
   .replace('</head>', '  <link rel="stylesheet" href="/app/bundle.css" />\n  </head>');
 
 fs.writeFileSync(path.join(outDir, 'index.html'), html, 'utf8');
-console.log('Built split bundle in dist/app/ and dist/index.html');
+console.log('Built split bundle in dist/app/, copied public/ assets and wrote dist/index.html');

@@ -1,0 +1,11 @@
+node_modules
+dist
+.git
+.github
+.vercel
+.freebuff
+data/auth.json
+data/.session-secret
+.env
+.env.*
+*.log

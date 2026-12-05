@@ -101,7 +101,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
       const res = await savePortfolioData(draft);
       onDataChange(structuredClone(draft));
       setDirty(false);
-      showToast(res.persistedToDisk ? 'Saved to data/portfolio.json' : 'Saved locally in browser');
+      showToast(res.persistedToDisk ? 'Published — your live site is updated' : 'Saved locally in browser');
     } catch (err) {
       if (err instanceof Error && err.message === 'AUTH_REQUIRED') {
         onLogout();

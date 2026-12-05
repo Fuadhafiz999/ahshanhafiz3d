@@ -8,6 +8,15 @@ dist/
 data/.session-secret
 data/auth.json
 
+# Environment and deployment metadata
+.env
+.env.local
+.env.*.local
+.vercel
+
+# Logs
+*.log
+
 # OS / editor
 .DS_Store
 Thumbs.db

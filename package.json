@@ -4,13 +4,18 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "node server.js",
+    "dev": "node --env-file-if-exists=.env server.js",
     "build": "node build.js",
     "typecheck": "tsc --noEmit",
+    "hash-password": "node scripts/hash-password.js",
     "set-password": "node scripts/set-password.js",
-    "start": "node server.js --prod"
+    "start": "node --env-file-if-exists=.env server.js --prod"
+  },
+  "engines": {
+    "node": ">=22"
   },
   "dependencies": {
+    "@vercel/blob": "^2.9.0",
     "esbuild": "^0.25.12",
     "express": "^4.21.2",
     "lucide-react": "^0.475.0",
