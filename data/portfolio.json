@@ -1,0 +1,565 @@
+{
+  "profile": {
+    "brandMark": "Fuad.",
+    "fullName": "Md. Ahshan Hafiz Fuad",
+    "roleTitle": "IT Support | Frontend Developer",
+    "introLine1Prefix": "I'm",
+    "introLine1Italic": "Fuad.",
+    "introLine2Prefix": "A",
+    "introLine2Italic": "frontend",
+    "introLine2Suffix": "developer.",
+    "leftCaption": "IT Support & Frontend Developer\nbased in Dhaka, Bangladesh.\nClean code, practical solutions.",
+    "rightCaption": "From UI/UX designs to fully\nresponsive websites & systems.\nHands-on execution.",
+    "avatarUrl": "/uploads/fuad-formal.png",
+    "cvUrl": "/uploads/Ahshan-Hafiz-Fuad-CV.pdf",
+    "cvFilename": "Ahshan-Hafiz-Fuad-CV.pdf",
+    "aboutBio": "I'm an IT Support and Frontend Developer based in Dhaka, Bangladesh. I enjoy turning UI/UX designs into polished, responsive websites — and I'm equally comfortable keeping systems running, from PC troubleshooting to software setup. I care about clean code, practical solutions and work that simply works for the people using it.",
+    "summaryBio": "IT Support and Frontend Developer with 2 years of hands-on experience in technical support, system setup, troubleshooting, and responsive web development. Experienced in building responsive websites from UI/UX designs and providing practical IT support for clients and end users.",
+    "location": "Dhaka, Bangladesh",
+    "email": "ahshanhafizfuad@gmail.com",
+    "phone": "+880 1954-691305",
+    "portfolioUrl": "https://ahshanhafizfuad.vercel.app/",
+    "formspreeEndpoint": "https://formspree.io/f/xljrjjjb",
+    "availabilityBadge": "Available for Frontend & IT Roles"
+  },
+  "stats": [
+    {
+      "id": "stat-exp",
+      "value": "2+",
+      "label": "Years Experience"
+    },
+    {
+      "id": "stat-proj",
+      "value": "10+",
+      "label": "Projects Done"
+    },
+    {
+      "id": "stat-skills",
+      "value": "20+",
+      "label": "Skills & Tools"
+    }
+  ],
+  "socials": [
+    {
+      "id": "soc-ig",
+      "label": "Instagram",
+      "url": "https://www.instagram.com/ahshanhafizfuad/",
+      "icon": "instagram",
+      "showInTopBar": true
+    },
+    {
+      "id": "soc-li",
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/ahshanhafizfuad",
+      "icon": "linkedin",
+      "showInTopBar": true
+    },
+    {
+      "id": "soc-figma",
+      "label": "Figma",
+      "url": "https://www.figma.com/@fuad01",
+      "icon": "figma",
+      "showInTopBar": false
+    }
+  ],
+  "works": [
+    {
+      "id": "proj-fuados",
+      "kind": "project",
+      "title": "Fuad OS — The CV",
+      "subtitle": "Interactive macOS Window Portfolio · React",
+      "category": "Web Application",
+      "year": "2026",
+      "ringRow": 2,
+      "accentColor": "#3b82f6",
+      "theme": "cobalt",
+      "image": "/assets/showcase-cobalt.jpg",
+      "rawImage": "/uploads/fuados.png",
+      "cardHeadline": "Fuad OS — The CV",
+      "cardSubline": "Desktop-inspired interactive portfolio system",
+      "cardBadge": "React · UI System",
+      "cardMetric": "OS UI",
+      "tags": [
+        "HTML",
+        "CSS",
+        "React"
+      ],
+      "description": [
+        "A personal portfolio website engineered to behave like a crisp macOS desktop environment, complete with a floating dock, top status bar, interactive window panes, and live calendar/chat widgets.",
+        "Built with a minimalist dark aesthetic, high-contrast typography, and disciplined whitespace so recruiters can explore About Me, Resume, Projects, Skills, and Hobbies like native desktop apps."
+      ],
+      "liveUrl": "https://fuados-the-cv.netlify.app/",
+      "featured": true
+    },
+    {
+      "id": "proj-beatles",
+      "kind": "project",
+      "title": "Beatles Creative Agency",
+      "subtitle": "Branding & Digital Agency Showcase",
+      "category": "Frontend Build",
+      "year": "2026",
+      "ringRow": 3,
+      "accentColor": "#2563eb",
+      "theme": "light",
+      "image": "/uploads/beatles.png",
+      "rawImage": "/uploads/beatles.png",
+      "cardHeadline": "Beatles Creative",
+      "cardSubline": "Digital experiences that inspire",
+      "cardBadge": "Bootstrap · Agency",
+      "cardMetric": "150+ Works",
+      "tags": [
+        "HTML",
+        "CSS",
+        "Bootstrap",
+        "Mobile Friendly"
+      ],
+      "description": [
+        "Beatles is a creative design agency specializing in branding, web design, and digital marketing. Built from pixel-accurate UI layouts into a responsive multi-section showcase.",
+        "Features responsive grid architecture, interactive service cards, portfolio gallery filtering, and mobile-first navigation powered by Bootstrap and custom CSS."
+      ],
+      "liveUrl": "https://beatles-a-creative-design-agency.netlify.app/",
+      "featured": true
+    },
+    {
+      "id": "proj-techsheba",
+      "kind": "project",
+      "title": "Techsheba Studio",
+      "subtitle": "Graphics Designer Portfolio & Brand Studio",
+      "category": "Brand & UI",
+      "year": "2026",
+      "ringRow": 1,
+      "accentColor": "#10b981",
+      "theme": "emerald",
+      "image": "/assets/showcase-emerald.jpg",
+      "rawImage": "/uploads/graphics1.png",
+      "cardHeadline": "Techsheba Studio",
+      "cardSubline": "Visual systems & brand identity",
+      "cardBadge": "HTML · CSS · JS",
+      "cardMetric": "+212% Recall",
+      "tags": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "description": [
+        "Techsheba is a high-impact graphic design and brand identity agency landing experience engineered with clean modular sections, bold editorial typography, and dynamic UI cards.",
+        "Showcases visual identity case studies, design sprint booking flows, and responsive motion accents crafted in semantic HTML, CSS, and vanilla JavaScript."
+      ],
+      "liveUrl": "https://graphics-designer-portfolio-s1-byfuad.netlify.app/",
+      "featured": true
+    },
+    {
+      "id": "proj-aquabot",
+      "kind": "project",
+      "title": "AquaBot — Smart Irrigation",
+      "subtitle": "IoT ESP32 & Blynk Smart Plant Watering",
+      "category": "IoT & Web",
+      "year": "2026",
+      "ringRow": 2,
+      "accentColor": "#16a34a",
+      "theme": "emerald",
+      "image": "/assets/showcase-botanical.jpg",
+      "rawImage": "/uploads/aquabot.png",
+      "cardHeadline": "Every drop automates care",
+      "cardSubline": "ESP32 + Blynk smart plant irrigation",
+      "cardBadge": "IoT · Web UI",
+      "cardMetric": "ESP32",
+      "tags": [
+        "HTML",
+        "CSS",
+        "Bootstrap",
+        "ESP32",
+        "Blynk IoT"
+      ],
+      "description": [
+        "An IoT-driven smart plant watering system powered by ESP32 microcontrollers and the Blynk cloud platform, enabling automated soil moisture monitoring and remote irrigation control from anywhere in the world.",
+        "Accompanied by a clean Bangla-English responsive product showcase website detailing system workflow, sensor hardware components, and real-world deployment scenarios."
+      ],
+      "liveUrl": "https://smart-plant-watering-system.netlify.app/",
+      "featured": true
+    },
+    {
+      "id": "proj-digital-curator",
+      "kind": "project",
+      "title": "Project Digital Curator",
+      "subtitle": "Editorial Typography & Spatial Web Study",
+      "category": "Editorial Web",
+      "year": "2026",
+      "ringRow": 3,
+      "accentColor": "#141517",
+      "theme": "light",
+      "image": "/uploads/digital-curator.png",
+      "rawImage": "/uploads/digital-curator.png",
+      "cardHeadline": "Digital Curator",
+      "cardSubline": "Form, function & editorial rigor",
+      "cardBadge": "Minimalist UI",
+      "cardMetric": "01 / Edit",
+      "tags": [
+        "HTML",
+        "CSS",
+        "Bootstrap"
+      ],
+      "description": [
+        "A silent dialogue between form and functionality — exploring the boundaries of digital space through architectural typography, restrained hierarchy, and editorial rigor.",
+        "Designed around generous negative space, crisp grid alignments, and calm interactive transitions across Exhibition, Archive, and Journal views."
+      ],
+      "liveUrl": "https://project-curator-editorial.netlify.app/",
+      "featured": true
+    },
+    {
+      "id": "proj-squadxtech",
+      "kind": "project",
+      "title": "SquadxTech Platform",
+      "subtitle": "Tech Product & Bootable Solutions Portal",
+      "category": "Product Landing",
+      "year": "2025",
+      "ringRow": 2,
+      "accentColor": "#e85d1c",
+      "theme": "ember",
+      "image": "/assets/showcase-ember.jpg",
+      "rawImage": "/uploads/squadxtech.png",
+      "cardHeadline": "Build reliable systems",
+      "cardSubline": "SquadxTech all-in-one IT & software suite",
+      "cardBadge": "Product · Support",
+      "cardMetric": "5-Yr Suite",
+      "tags": [
+        "HTML",
+        "CSS",
+        "Bootstrap",
+        "IT Support"
+      ],
+      "description": [
+        "A product-focused landing portal for SquadxTech highlighting all-in-one bootable Windows solutions, genuine licensing, essential software suites, and data recovery services.",
+        "Structured for high clarity with hexagonal feature diagrams, Bangla-English product breakdowns, and instant service contact funnels."
+      ],
+      "liveUrl": "https://squadxtech-project-website-incomplete.netlify.app/",
+      "featured": true
+    },
+    {
+      "id": "cert-nsda-it",
+      "kind": "certificate",
+      "title": "IT Support & Services — NSDA Lv.3",
+      "subtitle": "National Skills Certificate · 360 Hours",
+      "category": "Certification",
+      "year": "2026",
+      "ringRow": 3,
+      "accentColor": "#f59e0b",
+      "theme": "dark",
+      "image": "/uploads/cert-it-support.png",
+      "rawImage": "/uploads/cert-it-support.png",
+      "cardHeadline": "IT Support Lv.3",
+      "cardSubline": "NSDA Bangladesh National Qualification",
+      "cardBadge": "Certified · BNQF",
+      "cardMetric": "360 hrs",
+      "tags": [
+        "NSDA Level 3",
+        "PC Assembly",
+        "Networking",
+        "OS & Backup"
+      ],
+      "description": [
+        "Official National Skills Certificate in IT Support Service, Level-3 (360 hours) awarded under the Bangladesh National Qualification Framework (BNQF) by the National Skills Development Authority (NSDA), Prime Minister's Office.",
+        "Verified competencies include PC assembling and troubleshooting, OS installation and utility optimization, basic networking, data backup & recovery, software configuration, and workplace English communication. Serial: NSC-ICT-ITSS-L3-009903 · Valid until 31-07-2031."
+      ],
+      "pdfUrl": "/uploads/cert-it-support.pdf",
+      "issuer": "National Skills Development Authority (NSDA)",
+      "credentialLevel": "Level 3",
+      "credentialId": "NSC-ICT-ITSS-L3-009903",
+      "featured": true
+    },
+    {
+      "id": "cert-nsda-web",
+      "kind": "certificate",
+      "title": "Web Design for Freelancers — NSDA Lv.3",
+      "subtitle": "National Skills Certificate · 360 Hours",
+      "category": "Certification",
+      "year": "2026",
+      "ringRow": 1,
+      "accentColor": "#38bdf8",
+      "theme": "ocean",
+      "image": "/uploads/cert-web-design.png",
+      "rawImage": "/uploads/cert-web-design.png",
+      "cardHeadline": "Web Design Lv.3",
+      "cardSubline": "NSDA Certified Frontend & Freelancing",
+      "cardBadge": "Certified · BNQF",
+      "cardMetric": "360 hrs",
+      "tags": [
+        "NSDA Level 3",
+        "HTML & CSS",
+        "JavaScript",
+        "Client Delivery"
+      ],
+      "description": [
+        "Official National Skills Certificate in Web Design and Development for Freelancing, Level-3 (360 hours) awarded under the Bangladesh National Qualification Framework (BNQF) by NSDA.",
+        "Covers semantic HTML websites, CSS & responsive CSS frameworks, interactive JavaScript, image editing workflows, environment setup, and self-directed client communication. Serial: NSC-ICT-WDDF-L3-003063 · Valid until 08-05-2031."
+      ],
+      "pdfUrl": "/uploads/cert-web-design.pdf",
+      "issuer": "National Skills Development Authority (NSDA)",
+      "credentialLevel": "Level 3",
+      "credentialId": "NSC-ICT-WDDF-L3-003063",
+      "featured": true
+    },
+    {
+      "id": "hl-stackstudio",
+      "kind": "highlight",
+      "title": "StackStudio — Frontend Developer",
+      "subtitle": "Mar 2026 — Jul 2026 · Dhaka, Bangladesh",
+      "category": "Experience",
+      "year": "2026",
+      "ringRow": 2,
+      "accentColor": "#38bdf8",
+      "theme": "ocean",
+      "image": "/assets/showcase-ocean.jpg",
+      "rawImage": "/assets/showcase-ocean.jpg",
+      "cardHeadline": "Where UI becomes live code",
+      "cardSubline": "Frontend Developer at StackStudio",
+      "cardBadge": "Experience · 2026",
+      "cardMetric": "Client Web",
+      "tags": [
+        "UI/UX Conversion",
+        "Responsive Web",
+        "Frontend Engineering"
+      ],
+      "description": [
+        "Served as Frontend Developer at StackStudio in Dhaka, Bangladesh (Mar 2026 — Jul 2026), translating Figma and UI/UX concepts into pixel-accurate responsive websites for local and international client projects.",
+        "Collaborated across design handoffs to deliver fast, accessible, and cross-browser tested interfaces ready for production."
+      ],
+      "featured": false
+    },
+    {
+      "id": "hl-photography",
+      "kind": "highlight",
+      "title": "Alok Chitro — Photography",
+      "subtitle": "Street & Urban Visual Storytelling",
+      "category": "Photography",
+      "year": "2026",
+      "ringRow": 3,
+      "accentColor": "#f59e0b",
+      "theme": "ember",
+      "image": "/assets/showcase-photography.jpg",
+      "rawImage": "/assets/showcase-photography.jpg",
+      "cardHeadline": "City Light & Moments",
+      "cardSubline": "Everyday urban frames on @alok_chi_tr_o",
+      "cardBadge": "Hobby · Visuals",
+      "cardMetric": "@alok_chi_tr_o",
+      "tags": [
+        "Photography",
+        "Composition",
+        "Color Grading"
+      ],
+      "description": [
+        "Outside code and technical support, I explore Dhaka's everyday rhythms, golden-hour light, and architectural geometry through street photography.",
+        "This creative lens directly sharpens my instinct for framing, visual contrast, and lighting balance in frontend UI design."
+      ],
+      "liveUrl": "https://www.instagram.com/alok_chi_tr_o/",
+      "featured": false
+    },
+    {
+      "id": "hl-figma",
+      "kind": "highlight",
+      "title": "Figma UI Systems",
+      "subtitle": "Interface Explorations & Prototypes",
+      "category": "UI Design",
+      "year": "2026",
+      "ringRow": 1,
+      "accentColor": "#60a5fa",
+      "theme": "cobalt",
+      "image": "/assets/showcase-cobalt.jpg",
+      "rawImage": "/assets/showcase-cobalt.jpg",
+      "cardHeadline": "Interfaces built to flow",
+      "cardSubline": "Component systems & prototypes on @fuad01",
+      "cardBadge": "Figma · Design",
+      "cardMetric": "@fuad01",
+      "tags": [
+        "Figma",
+        "Adobe Illustrator",
+        "Canva",
+        "UI Systems"
+      ],
+      "description": [
+        "Sketching clean interface architectures, collecting design systems, and crafting interactive component studies published on Figma (@fuad01).",
+        "Bridges visual design intuition directly with clean HTML5, CSS3, Bootstrap, and JavaScript implementation."
+      ],
+      "liveUrl": "https://www.figma.com/@fuad01",
+      "featured": false
+    },
+    {
+      "id": "hl-itsupport",
+      "kind": "highlight",
+      "title": "SquadxTech — IT Support & Service",
+      "subtitle": "Aug 2024 — Jan 2026 · Dhaka, Bangladesh",
+      "category": "IT Support",
+      "year": "2025",
+      "ringRow": 1,
+      "accentColor": "#e85d1c",
+      "theme": "ember",
+      "image": "/assets/showcase-ember.jpg",
+      "rawImage": "/assets/showcase-ember.jpg",
+      "cardHeadline": "Zero-downtime systems",
+      "cardSubline": "Diagnostics, OS deployment & hardware care",
+      "cardBadge": "IT Service · 2+ Yrs",
+      "cardMetric": "20+ Tools",
+      "tags": [
+        "PC Troubleshooting",
+        "Windows Setup",
+        "Bootable Drives",
+        "Data Backup"
+      ],
+      "description": [
+        "Delivered hands-on IT Support & Service at SquadxTech (Aug 2024 — Jan 2026), handling PC troubleshooting, Windows deployment, system formatting, software setup, and data backup & recovery.",
+        "Prepared multi-OS bootable drives, maintained structured service records, and supported clients with rapid technical diagnostics."
+      ],
+      "featured": false
+    }
+  ],
+  "experience": [
+    {
+      "id": "exp-stackstudio",
+      "role": "Frontend Developer",
+      "company": "StackStudio",
+      "location": "Dhaka, Bangladesh",
+      "period": "Mar 2026 — Jul 2026",
+      "bullets": [
+        "Converted UI/UX designs into responsive websites for local and international client projects.",
+        "Supported frontend development and delivered design-accurate, user-friendly web interfaces."
+      ]
+    },
+    {
+      "id": "exp-squadxtech",
+      "role": "IT Support & Service",
+      "company": "SquadxTech",
+      "location": "Dhaka, Bangladesh",
+      "period": "Aug 2024 — Jan 2026",
+      "bullets": [
+        "Provided PC troubleshooting, Windows installation, system formatting, software setup, backup and basic hardware support.",
+        "Prepared bootable drives, managed service records and supported clients with technical issues."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "id": "edu-diploma",
+      "degree": "Diploma in Computer Science & Engineering",
+      "institution": "BCI Engineering Institute · Dhaka",
+      "period": "Expected 2026",
+      "notes": [
+        "Ongoing — focused on programming, web development and IT fundamentals."
+      ]
+    },
+    {
+      "id": "edu-hsc",
+      "degree": "HSC — Science",
+      "institution": "Bakshiganj Govt. K.U. College",
+      "period": "2022",
+      "notes": [
+        "Achieved a GPA of 4.08."
+      ]
+    }
+  ],
+  "skillGroups": [
+    {
+      "id": "sg-it",
+      "title": "IT Support",
+      "skills": [
+        "PC Troubleshooting",
+        "Windows Installation",
+        "System Formatting",
+        "Software Installation",
+        "Bootable Drives",
+        "Basic Hardware",
+        "Backup & Data"
+      ]
+    },
+    {
+      "id": "sg-fe",
+      "title": "Frontend Development",
+      "skills": [
+        "HTML5",
+        "CSS3",
+        "Responsive Design",
+        "Bootstrap",
+        "JavaScript (Basic)",
+        "WordPress (Basic)"
+      ]
+    },
+    {
+      "id": "sg-office",
+      "title": "Office & Productivity",
+      "skills": [
+        "Word",
+        "Excel",
+        "PowerPoint",
+        "Google Docs",
+        "Google Sheets",
+        "Google Drive",
+        "Google Forms"
+      ]
+    },
+    {
+      "id": "sg-design",
+      "title": "Design & Development Tools",
+      "skills": [
+        "Figma",
+        "Adobe Illustrator",
+        "Canva",
+        "Git/GitHub",
+        "VS Code"
+      ]
+    }
+  ],
+  "programmingLanguages": [
+    {
+      "id": "pl-html",
+      "name": "HTML",
+      "percent": 90
+    },
+    {
+      "id": "pl-css",
+      "name": "CSS",
+      "percent": 85
+    },
+    {
+      "id": "pl-bs",
+      "name": "Bootstrap",
+      "percent": 70
+    },
+    {
+      "id": "pl-js",
+      "name": "JavaScript",
+      "percent": 50
+    },
+    {
+      "id": "pl-php",
+      "name": "PHP (Learning)",
+      "percent": 10
+    }
+  ],
+  "speakingLanguages": [
+    {
+      "id": "sp-bn",
+      "name": "Bangla",
+      "level": "Native"
+    },
+    {
+      "id": "sp-en",
+      "name": "English",
+      "level": "Intermediate"
+    }
+  ],
+  "hobbies": [
+    {
+      "id": "hob-photo",
+      "title": "Photography",
+      "description": "Capturing everyday moments and city landscapes.",
+      "url": "https://www.instagram.com/alok_chi_tr_o/",
+      "icon": "camera"
+    },
+    {
+      "id": "hob-ui",
+      "title": "UI Design",
+      "description": "Sketching interfaces and collecting design inspiration.",
+      "url": "https://www.figma.com/@fuad01",
+      "icon": "palette"
+    }
+  ]
+}

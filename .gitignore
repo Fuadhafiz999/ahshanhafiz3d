@@ -1,0 +1,13 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Local secrets and runtime auth data (generated on first run)
+data/.session-secret
+data/auth.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
